@@ -1,10 +1,15 @@
 #SalesC Documentation
 *Created, Tested & Documented With Love By Alex Billson*
 ##Contents
-i. Introduction to SalesC
 1. Installation
 2. Basic Usage
 3. Complicated Usage
+
 ***
+
 ###What is SalesC?
-In the 21st century, developments have it that 
+In the 21st century, it is vital that a vendor (of any size) perform retail tasks as efficiently as possible. 
+Unfortunately, many Point of Sale systems often cost large amounts of money and require a somewhat steep learning curve which may not be optimal for the simpler retailers. 
+SalesC aims to provide a simple solution for these simple stores, written in (you guessed it) the C programming language using the solid GTK+ framework; the program is small, portable, localised and native across all platforms (Mac, Windows and Linux). This means that theoretically, using SalesC costs nothing and thanks to it's open source nature it may be modified and changed however the user wants it. 
+
+I hope you enjoy using SalesC as much as I enjoyed developing it.
