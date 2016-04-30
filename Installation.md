@@ -1,2 +1,1 @@
-##Installation
-###Downloading the SalesC Package
+##Downloading The SalesC Package
