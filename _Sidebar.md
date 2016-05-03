@@ -1,3 +1,5 @@
 [i. Index and Introduction](https://github.com/pielegacy/salesc/wiki)
+
 [1. Installation and Compilation](https://github.com/pielegacy/salesc/wiki/Installation)
+
 [2. Basic Usage](https://github.com/pielegacy/salesc/wiki/Basic-Usage)
