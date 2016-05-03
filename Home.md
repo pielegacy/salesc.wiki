@@ -6,7 +6,7 @@
 3. Complicated Usage
 
 ***
-
+![SalesC Desktop](http://s32.postimg.org/fn8gxh4ut/typical_sales_c.png)
 ###What is SalesC?
 In the 21st century, it is vital that a vendor (of any size) perform retail tasks as efficiently as possible. 
 Unfortunately, many Point of Sale systems often cost large amounts of money and require a somewhat steep learning curve which may not be optimal for the simpler retailers. 
