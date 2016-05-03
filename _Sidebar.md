@@ -7,3 +7,5 @@
 [3. Complicated Usage](https://github.com/pielegacy/salesc/wiki/Complicated-Usage)
 
 [4. Frequently Asked Questions](https://github.com/pielegacy/salesc/wiki/Frequently-Asked-Questions)
+
+[5. Upcoming Features](https://github.com/pielegacy/salesc/wiki/Upcoming-Features
