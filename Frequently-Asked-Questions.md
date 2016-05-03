@@ -2,7 +2,11 @@ _If you have any more specific questions, chuck us an email [here](mailto:alex_b
 
 __SalesC crashed randomly when processing a sale, am I okay?__
 
-I hope you're okay, as for the program this is an uncommon memory allocation bug thanks to a shoddy line of code in `salesbase.c`. For the most part I have fixed this bug but earlier releases may be more at risk.
+I hope you're okay, as for the program this is an uncommon memory allocation bug thanks to a shoddy line of code in `salesbase.c`. For the most part I have fixed this bug but earlier releases may be more at risk. Your sale should've processed however so no issues there.
+
+__Who is your inspiration for creating this project?__
+
+[Oh I don't know :3 .](https://github.com/macite)
 
 __What was the inspiration for SalesC?__
 
