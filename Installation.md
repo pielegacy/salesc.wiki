@@ -9,7 +9,7 @@ It is as simple as downloading the zip file, extracting all the contents and run
 
 Compiling SalesC on Ubuntu and OSX is a bit harder than downloading the pre-compiled package and is recommended for the technologically capable. 
 
-1. Download the source code from Github, this is as simple as visiting the index page and downloading the entire repo as a zip.
+1. Download the source code from Github, this is as simple as visiting the index page and downloading the entire repo as a zip or cloning the repo using git
 2. After extracting the zip, locate the folder in your terminal which includes all the C files, the make file and the "ui" sub directory
 3. There are only two dependencies for SalesC, GTK+ and SQLite. On a Ubuntu based environment, this only requires a two commands in the terminal:
 `sudo apt-get install libgtk3-dev` and `sudo apt-get install libsqlite3-dev`.
