@@ -4,6 +4,7 @@
 1. Installation
 2. Basic Usage
 3. Complicated Usage
+4. Frequently Asked Questions
 
 ***
 ![SalesC Desktop](http://s32.postimg.org/fn8gxh4ut/typical_sales_c.png)
