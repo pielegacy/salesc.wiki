@@ -1,5 +1,15 @@
 **The contents of this page are not necessary functions of SalesC but may be needed to edit the less accessible aspects of SalesC**
 
+##Structure of salesc.db
+![dbstructure](http://s32.postimg.org/qv9p8b311/autoiterate.png)
+
+The image above shows the structure of the salesc.db database, as you can see it really only comprises of three tables:
+- Sales : Holds all the items of a sale, links them together with a sale_group
+- Payments : Each payment is linked to a sale_group, holds data like amount and payment type
+- Products : The foundation of retail, product details are held in the product table
+
+This level of simplicity is all there for a reason, SalesC designed around the idea that the most basic form of a POS system revolves around these three elements. It is ideal for the sake of the program's functionality that any expansion for SalesC is based on one of these three elements and that the associated functions are updated to include these expansions. This is not to say that adding a value for a table is hard, in fact it's as easy as modifying the `db_create` method to include more fields. The challenge however comes when modifying the code of SalesC to include this new piece of data and so this is made easier by the clearly defined database structure of the program.
+
 ##Change auto-iteration of sale_id
 ![autoiteratevalue](http://s32.postimg.org/qrsjkkdn9/autoiterate.png)
 
