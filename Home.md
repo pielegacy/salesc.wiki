@@ -5,6 +5,7 @@
 2. Basic Usage
 3. Complicated Usage
 4. Frequently Asked Questions
+5. Upcoming Features
 
 ***
 ![SalesC Desktop](http://s32.postimg.org/fn8gxh4ut/typical_sales_c.png)
