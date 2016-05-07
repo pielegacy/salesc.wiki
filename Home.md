@@ -4,7 +4,7 @@
 1. Installation
 2. Basic Usage
 3. Complicated Usage
-4. Frequently Asked Questions
+4. Frequently Asked Questions and Research
 5. Upcoming Features
 
 ***
