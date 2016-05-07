@@ -13,6 +13,7 @@ If we want to make a sale we're going to need some products, so let's open the p
 Minimal? yes. Powerful? I think. In the end the products menu is the easiest way to add products in SalesC without learning the complicated SQL queries which I had to make to get this thing working. 
 By default, SalesC doesn't auto-iterate product entries and requires you manually put in a unique barcode/PLU number for each item. This can be changed in the configuration of your project (not available as of current release) or by changing the constant `auto-increment` in the main window file from 0 to 1. 
 The retrieve product button will allow for items to be updated, requiring you have filled out the PLU of the item you wish to update.
+As of the current version, discounts are added in when a new product is retrieved and updated (NOT ON INITIAL CREATION). Yes, SalesC will not update existing sales when a discount is applied as the price of the sold product is linked to a sale, not the product entity.
 If it is a new item, filling in all the fields and pressing submit will add a new product to the database and as of submitting it will be ready to use in a new sale window. 
 
 ## Sales
