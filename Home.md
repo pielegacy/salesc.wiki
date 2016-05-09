@@ -3,7 +3,7 @@
 ##Contents
 1. Installation
 2. Basic Usage
-3. Complicated Usage
+3. Developer Notes
 4. Frequently Asked Questions and Research
 5. Upcoming Features
 
