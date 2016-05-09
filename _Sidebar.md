@@ -4,7 +4,7 @@
 
 [2. Basic Usage](https://github.com/pielegacy/salesc/wiki/Basic-Usage)
 
-[3. Complicated Usage](https://github.com/pielegacy/salesc/wiki/Complicated-Usage)
+[3. Developer Notes](https://github.com/pielegacy/salesc/wiki/Complicated-Usage)
 
 [4. FAQs and Research](https://github.com/pielegacy/salesc/wiki/Frequently-Asked-Questions-&-Research-Material)
 
