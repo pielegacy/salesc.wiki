@@ -15,3 +15,5 @@ Unfortunately, many Point of Sale systems often cost large amounts of money and 
 SalesC aims to provide a simple solution for these simple stores, written in (you guessed it) the C programming language using the solid GTK+ framework; the program is small, portable, localised and native across all platforms (Mac, Windows and Linux). This means that theoretically, using SalesC costs nothing and thanks to it's open source nature it may be modified and changed however the user wants it. 
 
 I hope you enjoy using SalesC as much as I enjoyed developing it.
+
+Interested and want to get straight into it? [Watch this 6 minute installation video detailing how to set up SalesC](https://onedrive.live.com/redir?resid=E88BCE0DE02D0C11!248487&authkey=!AGKCYRiNxjyCC0A&ithint=video%2cmp4)
