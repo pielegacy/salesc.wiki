@@ -1,4 +1,6 @@
-<iframe src="https://onedrive.live.com/embed?cid=E88BCE0DE02D0C11&resid=E88BCE0DE02D0C11%21248487&authkey=AE8tu7TuirhtmgQ" width="320" height="256" frameborder="0" scrolling="no" allowfullscreen></iframe>
+##Video Tutorial
+This details both methods of installing SalesC, click the thumbnail below to watch :
+[![Preview](http://s32.postimg.org/fvu89q1v9/screenyfortute.png)](https://onedrive.live.com/redir?resid=E88BCE0DE02D0C11!248487&authkey=!AGKCYRiNxjyCC0A&ithint=video%2cmp4)
 
 ##Downloading The SalesC Release Package
 This method currently only supports Ubuntu based Linux distros but requires no compilation and is ready to use out of the zip!
