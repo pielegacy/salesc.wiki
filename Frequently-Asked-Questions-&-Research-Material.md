@@ -37,6 +37,7 @@ That for the most part is how each main part works in plain terms, there are mor
 __Oi mate, that array's not dynamic__
 
 I know it's not and I'm sorry :(
+_MAJOR EDIT :_ The list which holds your items in a sale is now dynamic, oath
 
 __Who is your inspiration for creating this project?__
 
