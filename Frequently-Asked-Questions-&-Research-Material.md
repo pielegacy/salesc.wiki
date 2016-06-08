@@ -16,6 +16,10 @@ By separating the logical code from the GUI specific code, the whole system is m
 
 Also memory allocation, but that was a learning process which I have slowly fixed with time.
 
+_Final Addition_
+
+Yeah memory allocation was my biggest gripe, if I would go back and restart this project that would be my number one concern to ensure that it runs as smooth as possible.
+
 __What exactly is the flow of SalesC's functionality? I don't want to read the code because it's icky so please can you tell me how it works?__
 
 So basically, if you were to start up SalesC for the first time and wanted to add some items, make a sale and then view the sale it would go something like this :
