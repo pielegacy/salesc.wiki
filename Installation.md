@@ -6,7 +6,7 @@ This details both methods of installing SalesC, click the thumbnail below to wat
 This method currently only supports Ubuntu based Linux distros but requires no compilation and is ready to use out of the zip!
 It is as simple as downloading the zip file, extracting all the contents and running "SalesC".
 
-[Download Here](https://github.com/pielegacy/salesc/files/246278/SalesC.Release.0.05.zip)
+[Download Here](https://github.com/pielegacy/salesc/releases/download/0.99999998/SalesC.Release.Cain.zip)
 
 ##Downloading and compiling SalesC Source Code
 ![Compilation](http://s32.postimg.org/lzlezgw9h/compilation.png)
