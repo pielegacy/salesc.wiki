@@ -1,5 +1,8 @@
 #SalesC Documentation
 *Created, Tested & Documented With Love By Alex Billson*
+
+_This Documentation for my custom program "SalesC" is what I hope will satisfy the requirements for the High Distinction Research Project_
+
 ##Contents
 1. Installation
 2. Basic Usage
